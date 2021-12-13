@@ -63,14 +63,14 @@ We used Java & C#. And our development environments are Android Studio and Unity
 [cannon.js library](https://github.com/schteppe/cannon.js?files=1)
 
 ## Team members & roles
-- **201933089 장준** - junnim123@naver.com 
-  - **Role : Animation(Map, object implementation), physics (engine)**  
-- **201935034 김한결** - hannn0414@naver.com 
-  - **Role : Animation(Coin object implementation, Collision)** 
-- **201935042 문혜정** - buty1013@naver.com
-  - **Role : Animation(Map, object implementation), physics (engine)**  
-- **201935117 임수이** - sylim9387@naver.com 
-  - **Role : Interface(Implementation of  time, score management logic)** 
+- **201735626 윤호운** - junnim123@naver.com 
+  - **Role : Hand-writing Recognition**  
+- **201935042 문혜정** - buty1013@gmail.com
+  - **Role : AR** 
+- **201935052 박진화** - erinpark001@gmail.com
+  - **Role : Magic pen**  
+- **201935071 안치현** - april6607@naver.com 입니다!
+  - **Role : AR** 
 
 
 
