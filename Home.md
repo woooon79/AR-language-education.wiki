@@ -82,7 +82,7 @@ We used Java & C#. And our development environments are Android Studio and Unity
   - **Role : AR** 
 - **201935052 박진화** - erinpark001@gmail.com
   - **Role : Magic pen**  
-- **201935071 안치현** - april6607@naver.com 입니다!
+- **201935071 안치현** - april6607@naver.com
   - **Role : AR** 
 
 
