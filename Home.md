@@ -20,36 +20,37 @@ We used Java & C#. And our development environments are Android Studio and Unity
 
 
 ## Contents
-- **Joystick : Move the position of the car with a joystick. You have to move well to avoid obstacles.**
+![capture](https://user-images.githubusercontent.com/82637076/145889926-ba35bc89-d054-41ac-9512-89779e2163cd.png)  
+- **When an explanatory voice is released, the user dictates the word.**
 
-- **Time limit : 30 seconds limit, you can't get a score after 30 seconds.**
+- **User dictates the answer(word) in the air by using “magic pen”(IOT device)**
 
-- **Coin : If a car hits a coin, you can get 5 points.** 
+- **Check the spelling of the word written by user.** 
 
-- **Reset : When the reset button is pressed, the car returns to the initial position, and the score is initialized to 0 point.**
+- **If correct, float the word image as an AR object.**
 
 
 ## Key features 
-- **1. You need to download entire folder**
+- **Magic pen : It recognizes its position and movement and transmits what it draws to the device. It is more convenient and free to use the app away from the device. You can write in the air and recognize it.**
 
-- **2. There is a need for an extension program of chrome called "web server for chrome".**
+- **Hand-writing recognition : It recognizes the user’s handwriting through the camera and checks the spelling.**
 
-- **3. Execute it and connect the folder by "CHOOSE FOLDER".**
-
-- **4. Run the "web server url".**
-
-- **5. get into "..\CG_termProject_teamD\CoinCarRacing\carGame"**
+- **AR : Display the AR object corresponding to the word written by the user. AR objects can be moved 
+through touch or drag.**
 
 ## Technology
-- **1. You need to download entire folder**
+- **Magic pen**  
+Connection with instrument => Bluetooth  
+Recognizing the movement of the pen => Acceleration sensor & Gyroscope sensor
 
-- **2. There is a need for an extension program of chrome called "web server for chrome".**
+- **Hand-writing recognition**  
+Google Cloud Vision API recognizes the words that users write down and compares them to the actual words to determine if they are correct.
 
-- **3. Execute it and connect the folder by "CHOOSE FOLDER".**
 
-- **4. Run the "web server url".**
+- **AR visualization**  
+AR content is produced using ARCore sdk for Unity.  
+AR objects and animations are taken free of charge from mixamo.
 
-- **5. get into "..\CG_termProject_teamD\CoinCarRacing\carGame"**
 
 
 
@@ -79,11 +80,11 @@ We used Java & C#. And our development environments are Android Studio and Unity
 - **201735626 윤호운** - 
   - **Role : Hand-writing Recognition**  
 - **201935042 문혜정** - buty1013@gmail.com
-  - **Role : AR** 
+  - **Role : AR visalization** 
 - **201935052 박진화** - erinpark001@gmail.com
   - **Role : Magic pen**  
 - **201935071 안치현** - april6607@naver.com
-  - **Role : AR** 
+  - **Role : AR visualization** 
 
 
 
