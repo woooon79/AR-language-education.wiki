@@ -1,7 +1,7 @@
 Welcome to the AR-language-education wiki!
 
 
-# 2021 Graduation Project(2) - AR-language-education application
+# 2021 Graduation Project2 - AR language education application
 **This project is a graduation-project,   
 and its object is to improve programming skills and ability to cooperate with members.  
 We used Java & C#. And our development environments are Android Studio and Unity**
@@ -54,16 +54,29 @@ We used Java & C#. And our development environments are Android Studio and Unity
 
 
 ## References
-[Joystick & Camera](https://codepen.io/FRADAR/pen/XWgdaGR)
+[Refer to the Raspberry Pie interface.](https://fishpoint.tistory.com/5306
+)
 
-[Coin collision & Collision sound](https://velog.io/@9rganizedchaos/Three.js-journey-%EA%B0%95%EC%9D%98%EB%85%B8%ED%8A%B8-20)
+[Bluetooth connection refernece](https://yeolco.tistory.com/80
+)
 
-[Collision detection](https://velog.io/@9rganizedchaos/Three.js-journey-%EA%B0%95%EC%9D%98%EB%85%B8%ED%8A%B8-20)
+[Development of algorithms that receive separate vowels of initial, neutral, and longitudinal consonants](https://manuscriptlink-society-file.s3-ap-northeast-1.amazonaws.com/kips/conference/2020fall/presentation/KIPS_C2020B0270.pdf )
 
-[cannon.js library](https://github.com/schteppe/cannon.js?files=1)
+[Refer to the handwriting recognition program in Korean Git(1)](https://github.com/MijeongJeon/KoreanClassification_Keras_Coreml)
 
+[Refer to the handwriting recognition program in Korean Git(2)](https://github.com/IBM/tensorflow-hangul-recognition/blob/master/README-ko.md)
+
+[Refer to the handwriting recognition program in Korean Git(3)](https://junstar92.tistory.com/154)
+
+[Google Cloud Vision Image Handwriting Recognition](https://cloud.google.com/vision/docs/handwriting?hl=ko#vision-document-text-detection-drest)
+
+[Reference Example [Rakugaki]](https://whatever.co/work/rakugakiar/)
+
+[How to use ARCore sdk for UNITY](https://developers.google.com/ar/develop/unity/quickstart-android)
+
+[The game using sdk](https://www.manomotion.com/create-your-hand-tracking-game/)
 ## Team members & roles
-- **201735626 윤호운** - junnim123@naver.com 
+- **201735626 윤호운** - 
   - **Role : Hand-writing Recognition**  
 - **201935042 문혜정** - buty1013@gmail.com
   - **Role : AR** 
