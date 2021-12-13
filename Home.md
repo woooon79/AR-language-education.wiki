@@ -10,13 +10,13 @@ We used Java & C#. And our development environments are Android Studio and Unity
 ![capture](https://user-images.githubusercontent.com/82637076/145885881-9be702d1-bed3-4688-8c44-de623f8b9d7f.png)
 
 ## Background
-- **Joystick : Move the position of the car with a joystick. You have to move well to avoid obstacles.**
+- **Current situation : Various educational methods combined with various technologies such as VR/AR/AI have been created, and the quality of learning contents is also improving.**
 
-- **Time limit : 30 seconds limit, you can't get a score after 30 seconds.**
+- **Problem : Traditional letter education for infants is simply limited to images or images.**
 
-- **Coin : If a car hits a coin, you can get 5 points.** 
+- **Resolution : Production of AR-based letter learning programs for infants (age 4-7).** 
 
-- **Reset : When the reset button is pressed, the car returns to the initial position, and the score is initialized to 0 point.**
+- **Benefit : It is expected that learning will be fun and easy by stimulating children's interest. (Increase immersiveness & cognitive skill)**
 
 
 ## Contents
