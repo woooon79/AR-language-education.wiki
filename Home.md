@@ -35,7 +35,7 @@ We used Java & C#. And our development environments are Android Studio and Unity
 
 - **Hand-writing recognition : It recognizes the user’s handwriting through the camera and checks the spelling.**
 
-- **AR visualization: Display the AR object corresponding to the word written by the user. AR objects can be moved 
+- **AR visualization : Display the AR object corresponding to the word written by the user. AR objects can be moved 
 through touch or drag.**
 
 ## Technology
