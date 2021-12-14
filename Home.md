@@ -77,7 +77,7 @@ AR objects and animations are taken free of charge from mixamo.
 
 [The game using sdk](https://www.manomotion.com/create-your-hand-tracking-game/)
 ## Team members & roles
-- **201735626 윤호운** - 
+- **201735626 윤호운** - hannah1258@naver.com
   - **Role : Hand-writing Recognition**  
 - **201935042 문혜정** - buty1013@gmail.com
   - **Role : AR visalization** 
