@@ -1,7 +1,7 @@
 Welcome to the AR-language-education wiki!
 
 
-# 2021 Graduation Project2 - AR language education application
+# Graduation Project - AR language education application
 **This project is a graduation-project,   
 and its object is to improve programming skills and ability to cooperate with members.  
 We used Java & C#. And our development environments are Android Studio and Unity**
